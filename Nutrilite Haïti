@@ -1,0 +1,1034 @@
+https://github.com/jeaneliedorissaint97-svg/scaling-rotary-phone.git
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nutrilite Double X - Formation DISC & Vente</title>
+    <style>
+        :root {
+            --primary-blue: #1a5f7a;
+            --secondary-teal: #2a9d8f;
+            --accent-coral: #e63946;
+            --accent-orange: #f4a261;
+            --light-bg: #f8f9fa;
+            --dark-text: #333333;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', system-ui, sans-serif;
+        }
+        
+        body {
+            background-color: var(--light-bg);
+            color: var(--dark-text);
+            line-height: 1.6;
+        }
+        
+        /* Header & Navigation */
+        header {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--secondary-teal) 100%);
+            color: white;
+            padding: 1rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo span {
+            color: #ffd166;
+        }
+        
+        .nav-controls {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        
+        .language-selector {
+            display: flex;
+            gap: 10px;
+        }
+        
+        .lang-btn {
+            background: rgba(255, 255, 255, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+        
+        .lang-btn:hover, .lang-btn.active {
+            background: white;
+            color: var(--primary-blue);
+        }
+        
+        .user-type-selector {
+            display: flex;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 25px;
+            padding: 5px;
+        }
+        
+        .user-btn {
+            padding: 10px 20px;
+            border-radius: 20px;
+            border: none;
+            background: transparent;
+            color: white;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+        
+        .user-btn.active {
+            background: white;
+            color: var(--primary-blue);
+        }
+        
+        /* Main Content */
+        .main-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: white;
+            border-radius: 15px;
+            padding: 3rem;
+            margin-bottom: 2rem;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        }
+        
+        .hero h1 {
+            color: var(--primary-blue);
+            margin-bottom: 1rem;
+            font-size: 2.5rem;
+        }
+        
+        .hero-subtitle {
+            font-size: 1.2rem;
+            color: #666;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+        }
+        
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .btn {
+            padding: 15px 30px;
+            border-radius: 30px;
+            font-weight: 700;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(to right, var(--primary-blue), var(--secondary-teal));
+            color: white;
+            box-shadow: 0 4px 10px rgba(26, 95, 122, 0.3);
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 15px rgba(26, 95, 122, 0.4);
+        }
+        
+        .btn-secondary {
+            background: white;
+            color: var(--primary-blue);
+            border: 2px solid var(--primary-blue);
+        }
+        
+        .btn-secondary:hover {
+            background: var(--primary-blue);
+            color: white;
+        }
+        
+        /* DISC Section */
+        .section-title {
+            text-align: center;
+            color: var(--primary-blue);
+            margin: 3rem 0 2rem;
+            font-size: 2rem;
+        }
+        
+        .disc-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 3rem;
+        }
+        
+        .personality-card {
+            background: white;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s;
+            border-top: 5px solid;
+            height: 100%;
+        }
+        
+        .personality-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .personality-card.d { border-color: var(--accent-coral); }
+        .personality-card.i { border-color: var(--accent-orange); }
+        .personality-card.s { border-color: var(--secondary-teal); }
+        .personality-card.c { border-color: var(--primary-blue); }
+        
+        .personality-icon {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+        
+        .personality-title {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        
+        .personality-subtitle {
+            font-size: 1rem;
+            color: #666;
+            margin-bottom: 20px;
+        }
+        
+        /* Trainer Section */
+        .trainer-section {
+            background: white;
+            border-radius: 15px;
+            padding: 3rem;
+            margin: 3rem 0;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        }
+        
+        .trainer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 2rem;
+        }
+        
+        .trainer-card {
+            background: var(--light-bg);
+            padding: 25px;
+            border-radius: 10px;
+            border-left: 4px solid var(--secondary-teal);
+        }
+        
+        /* Lead Generation Form */
+        .lead-form-container {
+            background: white;
+            border-radius: 15px;
+            padding: 3rem;
+            margin: 3rem 0;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--primary-blue);
+        }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 1rem;
+        }
+        
+        .form-group textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+        
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        
+        /* Product Highlights */
+        .highlights-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin: 2rem 0;
+        }
+        
+        .highlight-card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s;
+        }
+        
+        .highlight-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--primary-blue);
+            color: white;
+            padding: 3rem 2rem;
+            margin-top: 4rem;
+        }
+        
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+        }
+        
+        .footer-section h3 {
+            margin-bottom: 1.5rem;
+            color: #ffd166;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 1rem;
+        }
+        
+        .social-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+        
+        .social-btn:hover {
+            background: white;
+            color: var(--primary-blue);
+            transform: translateY(-3px);
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .nav-controls {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            .hero {
+                padding: 2rem 1rem;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+            
+            .disc-container {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        /* Hidden sections by default */
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">Double X<span>Nutrilite</span></div>
+            
+            <div class="nav-controls">
+                <div class="language-selector">
+                    <button class="lang-btn active" data-lang="fr">FR</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="ht">HT</button>
+                </div>
+                
+                <div class="user-type-selector">
+                    <button class="user-btn active" data-user="client" data-lang-key="nav-client">Client</button>
+                    <button class="user-btn" data-user="distributor" data-lang-key="nav-distributor">Distributeur</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="main-container">
+        <!-- CLIENT SECTION -->
+        <section id="client-section">
+            <!-- Hero -->
+            <div class="hero">
+                <h1 data-lang-key="client-hero-title">Double X Nutrilite : Nutrition Complète</h1>
+                <p class="hero-subtitle" data-lang-key="client-hero-subtitle">
+                    La formule triple action la plus aboutie : vitamines, minéraux, antioxydants et concentrés de plantes exclusifs pour une vitalité optimale.
+                </p>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary" data-lang-key="client-cta1">Découvrir les bénéfices</button>
+                    <button class="btn btn-secondary" onclick="scrollToSection('lead-form')" data-lang-key="client-cta2">Obtenir un conseil gratuit</button>
+                </div>
+            </div>
+
+            <!-- Product Highlights -->
+            <h2 class="section-title" data-lang-key="client-highlights-title">Pourquoi Double X ?</h2>
+            <div class="highlights-grid">
+                <div class="highlight-card">
+                    <div class="personality-icon">🌿</div>
+                    <h3 data-lang-key="highlight1-title">Concentrés de Plantes</h3>
+                    <p data-lang-key="highlight1-desc">Extraits exclusifs de plantes cultivées sans pesticides dans nos fermes Nutrilite</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="personality-icon">⚗️</div>
+                    <h3 data-lang-key="highlight2-title">Triple Formule Scientifique</h3>
+                    <p data-lang-key="highlight2-desc">3 complexes distincts pour une absorption et une efficacité optimales</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="personality-icon">🛡️</div>
+                    <h3 data-lang-key="highlight3-title">Protection Antioxydante</h3>
+                    <p data-lang-key="highlight3-desc">Combinaison unique pour protéger vos cellules du stress oxydatif</p>
+                </div>
+            </div>
+
+            <!-- DISC Section -->
+            <h2 class="section-title" data-lang-key="disc-title">Adapter votre approche avec le DISC</h2>
+            <div class="disc-container">
+                <!-- D Card -->
+                <div class="personality-card d">
+                    <div class="personality-icon">🚀</div>
+                    <div class="personality-title" data-lang-key="d-title">DOMINANT</div>
+                    <div class="personality-subtitle" data-lang-key="d-subtitle">Le Bâtisseur • Orienté Résultats</div>
+                    <p data-lang-key="d-desc">Direct, compétitif, aime les défis et les résultats concrets. Valorise l'efficacité et le gain de temps.</p>
+                    <div style="margin-top: 20px;">
+                        <button class="btn btn-primary" style="width: 100%;" onclick="showPitch('d')" data-lang-key="d-cta">Voir le pitch adapté</button>
+                    </div>
+                </div>
+                
+                <!-- I Card -->
+                <div class="personality-card i">
+                    <div class="personality-icon">🎯</div>
+                    <div class="personality-title" data-lang-key="i-title">INFLUENT</div>
+                    <div class="personality-subtitle" data-lang-key="i-subtitle">Le Communicateur • Sociable</div>
+                    <p data-lang-key="i-desc">Enthousiaste, persuasif, optimiste. Aime les relations sociales et être au centre de l'attention.</p>
+                    <div style="margin-top: 20px;">
+                        <button class="btn btn-primary" style="width: 100%;" onclick="showPitch('i')" data-lang-key="i-cta">Voir le pitch adapté</button>
+                    </div>
+                </div>
+                
+                <!-- S Card -->
+                <div class="personality-card s">
+                    <div class="personality-icon">🤝</div>
+                    <div class="personality-title" data-lang-key="s-title">STABLE</div>
+                    <div class="personality-subtitle" data-lang-key="s-subtitle">Le Collaborateur • Fiable</div>
+                    <p data-lang-key="s-desc">Loyal, patient, coopératif. Cherche la stabilité, la sécurité et les relations harmonieuses.</p>
+                    <div style="margin-top: 20px;">
+                        <button class="btn btn-primary" style="width: 100%;" onclick="showPitch('s')" data-lang-key="s-cta">Voir le pitch adapté</button>
+                    </div>
+                </div>
+                
+                <!-- C Card -->
+                <div class="personality-card c">
+                    <div class="personality-icon">🔬</div>
+                    <div class="personality-title" data-lang-key="c-title">CONSCIENCIEUX</div>
+                    <div class="personality-subtitle" data-lang-key="c-subtitle">L'Analyste • Précis</div>
+                    <p data-lang-key="c-desc">Méthodique, précis, analytique. Valorise la qualité, les données et les processus rigoureux.</p>
+                    <div style="margin-top: 20px;">
+                        <button class="btn btn-primary" style="width: 100%;" onclick="showPitch('c')" data-lang-key="c-cta">Voir le pitch adapté</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lead Generation Form -->
+            <div id="lead-form" class="lead-form-container">
+                <h2 class="section-title" data-lang-key="lead-form-title">Obtenez votre consultation gratuite</h2>
+                <form id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name" data-lang-key="form-name">Nom complet *</label>
+                            <input type="text" id="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" data-lang-key="form-email">Email *</label>
+                            <input type="email" id="email" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone" data-lang-key="form-phone">Téléphone</label>
+                            <input type="tel" id="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="interest" data-lang-key="form-interest">Centre d'intérêt</label>
+                            <select id="interest">
+                                <option value="" data-lang-key="form-option1">Sélectionnez une option</option>
+                                <option value="product" data-lang-key="form-option2">Produit Double X</option>
+                                <option value="business" data-lang-key="form-option3">Opportunité d'affaires</option>
+                                <option value="both" data-lang-key="form-option4">Les deux</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message" data-lang-key="form-message">Message ou questions</label>
+                        <textarea id="message"></textarea>
+                    </div>
+                    
+                    <div class="form-group" style="text-align: center; margin-top: 30px;">
+                        <button type="submit" class="btn btn-primary" style="padding: 15px 40px;" data-lang-key="form-submit">Envoyer la demande</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- DISTRIBUTOR SECTION (Hidden by default) -->
+        <section id="distributor-section" class="hidden">
+            <!-- Trainer Hero -->
+            <div class="hero">
+                <h1 data-lang-key="dist-hero-title">Espace Formation Distributeurs</h1>
+                <p class="hero-subtitle" data-lang-key="dist-hero-subtitle">
+                    Maîtrisez l'approche DISC pour multiplier vos ventes de Double X. Outils, scripts et stratégies éprouvées.
+                </p>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary" onclick="scrollToSection('training-content')" data-lang-key="dist-cta1">Accéder aux formations</button>
+                    <button class="btn btn-secondary" data-lang-key="dist-cta2">Télécharger les outils</button>
+                </div>
+            </div>
+
+            <!-- Training Content -->
+            <div id="training-content" class="trainer-section">
+                <h2 class="section-title" data-lang-key="training-title">Formation avancée DISC</h2>
+                
+                <div class="trainer-grid">
+                    <div class="trainer-card">
+                        <h3 data-lang-key="training1-title">🎯 Identifier les profils</h3>
+                        <p data-lang-key="training1-desc">Apprenez à reconnaître les 4 types de personnalité en moins de 5 minutes d'entretien. Questions clés et signes révélateurs.</p>
+                        <button class="btn btn-secondary" style="margin-top: 15px;" data-lang-key="training-btn">Voir la fiche technique</button>
+                    </div>
+                    
+                    <div class="trainer-card">
+                        <h3 data-lang-key="training2-title">💬 Scripts adaptés</h3>
+                        <p data-lang-key="training2-desc">Téléchargez nos scripts de vente pré-rédigés pour chaque profil DISC. Personnalisez-les selon votre style.</p>
+                        <button class="btn btn-secondary" style="margin-top: 15px;" data-lang-key="training-btn">Télécharger les scripts</button>
+                    </div>
+                    
+                    <div class="trainer-card">
+                        <h3 data-lang-key="training3-title">📊 Tableau de comparaison</h3>
+                        <p data-lang-key="training3-desc">Visualisez les différences entre les profils et les arguments qui fonctionnent le mieux pour chacun.</p>
+                        <button class="btn btn-secondary" style="margin-top: 15px;" data-lang-key="training-btn">Voir le tableau comparatif</button>
+                    </div>
+                    
+                    <div class="trainer-card">
+                        <h3 data-lang-key="training4-title">🎥 Vidéos démonstration</h3>
+                        <p data-lang-key="training4-desc">Regardez des simulations de ventes réelles avec chaque type de personnalité. Analysez les techniques gagnantes.</p>
+                        <button class="btn btn-secondary" style="margin-top: 15px;" data-lang-key="training-btn">Accéder aux vidéos</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sales Tools -->
+            <div class="trainer-section">
+                <h2 class="section-title" data-lang-key="tools-title">Boîte à outils du distributeur</h2>
+                
+                <div class="highlights-grid">
+                    <div class="highlight-card">
+                        <div class="personality-icon">📱</div>
+                        <h3 data-lang-key="tool1-title">Présentations PowerPoint</h3>
+                        <p data-lang-key="tool1-desc">Présentations clés en main adaptées à différents contextes (individuel, groupe, webinaire)</p>
+                    </div>
+                    
+                    <div class="highlight-card">
+                        <div class="personality-icon">📋</div>
+                        <h3 data-lang-key="tool2-title">Fiches produits détaillées</h3>
+                        <p data-lang-key="tool2-desc">Arguments techniques, études scientifiques et FAQ pour répondre à toutes les objections</p>
+                    </div>
+                    
+                    <div class="highlight-card">
+                        <div class="personality-icon">📈</div>
+                        <h3 data-lang-key="tool3-title">Calculateur de revenus</h3>
+                        <p data-lang-key="tool3-desc">Outil pour montrer le potentiel de revenus avec différents scénarios de développement</p>
+                    </div>
+                    
+                    <div class="highlight-card">
+                        <div class="personality-icon">👥</div>
+                        <h3 data-lang-key="tool4-title">Guide de recrutement</h3>
+                        <p data-lang-key="tool4-desc">Méthodologie pour identifier, approcher et former de nouveaux distributeurs</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3 data-lang-key="footer-about">Double X Nutrilite</h3>
+                <p data-lang-key="footer-desc">La nutrition complète depuis 1934. Formule triple action avec concentrés de plantes exclusifs.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/share/1ADxWgSA9U/" target="_blank" class="social-btn">FB</a>
+                    <a href="#" class="social-btn">IG</a>
+                    <a href="#" class="social-btn">YT</a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3 data-lang-key="footer-contact">Contact</h3>
+                <p data-lang-key="footer-email">Email: info@nutrilite-example.com</p>
+                <p data-lang-key="footer-phone">Téléphone: +509 XX XX XX XX</p>
+                <p data-lang-key="footer-hours">Lun-Ven: 9h-18h</p>
+            </div>
+            
+            <div class="footer-section">
+                <h3 data-lang-key="footer-links">Liens rapides</h3>
+                <p><a href="#client-section" style="color: white; text-decoration: none;" data-lang-key="footer-link1">Espace Client</a></p>
+                <p><a href="#distributor-section" style="color: white; text-decoration: none;" data-lang-key="footer-link2">Espace Distributeur</a></p>
+                <p><a href="#lead-form" style="color: white; text-decoration: none;" data-lang-key="footer-link3">Demande de consultation</a></p>
+            </div>
+        </div>
+        
+        <div style="text-align: center; margin-top: 3rem; padding-top: 2rem; border-top: 1px solid rgba(255, 255, 255, 0.1);">
+            <p data-lang-key="footer-copyright">© 2024 Nutrilite Double X. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Multilingual Content
+        const translations = {
+            fr: {
+                // Navigation
+                "nav-client": "Client",
+                "nav-distributor": "Distributeur",
+                
+                // Client Section
+                "client-hero-title": "Double X Nutrilite : Nutrition Complète",
+                "client-hero-subtitle": "La formule triple action la plus aboutie : vitamines, minéraux, antioxydants et concentrés de plantes exclusifs pour une vitalité optimale.",
+                "client-cta1": "Découvrir les bénéfices",
+                "client-cta2": "Obtenir un conseil gratuit",
+                "client-highlights-title": "Pourquoi Double X ?",
+                
+                // Highlights
+                "highlight1-title": "Concentrés de Plantes",
+                "highlight1-desc": "Extraits exclusifs de plantes cultivées sans pesticides dans nos fermes Nutrilite",
+                "highlight2-title": "Triple Formule Scientifique",
+                "highlight2-desc": "3 complexes distincts pour une absorption et une efficacité optimales",
+                "highlight3-title": "Protection Antioxydante",
+                "highlight3-desc": "Combinaison unique pour protéger vos cellules du stress oxydatif",
+                
+                // DISC
+                "disc-title": "Adapter votre approche avec le DISC",
+                "d-title": "DOMINANT",
+                "d-subtitle": "Le Bâtisseur • Orienté Résultats",
+                "d-desc": "Direct, compétitif, aime les défis et les résultats concrets. Valorise l'efficacité et le gain de temps.",
+                "d-cta": "Voir le pitch adapté",
+                "i-title": "INFLUENT",
+                "i-subtitle": "Le Communicateur • Sociable",
+                "i-desc": "Enthousiaste, persuasif, optimiste. Aime les relations sociales et être au centre de l'attention.",
+                "i-cta": "Voir le pitch adapté",
+                "s-title": "STABLE",
+                "s-subtitle": "Le Collaborateur • Fiable",
+                "s-desc": "Loyal, patient, coopératif. Cherche la stabilité, la sécurité et les relations harmonieuses.",
+                "s-cta": "Voir le pitch adapté",
+                "c-title": "CONSCIENCIEUX",
+                "c-subtitle": "L'Analyste • Précis",
+                "c-desc": "Méthodique, précis, analytique. Valorise la qualité, les données et les processus rigoureux.",
+                "c-cta": "Voir le pitch adapté",
+                
+                // Lead Form
+                "lead-form-title": "Obtenez votre consultation gratuite",
+                "form-name": "Nom complet *",
+                "form-email": "Email *",
+                "form-phone": "Téléphone",
+                "form-interest": "Centre d'intérêt",
+                "form-option1": "Sélectionnez une option",
+                "form-option2": "Produit Double X",
+                "form-option3": "Opportunité d'affaires",
+                "form-option4": "Les deux",
+                "form-message": "Message ou questions",
+                "form-submit": "Envoyer la demande",
+                
+                // Distributor Section
+                "dist-hero-title": "Espace Formation Distributeurs",
+                "dist-hero-subtitle": "Maîtrisez l'approche DISC pour multiplier vos ventes de Double X. Outils, scripts et stratégies éprouvées.",
+                "dist-cta1": "Accéder aux formations",
+                "dist-cta2": "Télécharger les outils",
+                
+                // Training
+                "training-title": "Formation avancée DISC",
+                "training1-title": "🎯 Identifier les profils",
+                "training1-desc": "Apprenez à reconnaître les 4 types de personnalité en moins de 5 minutes d'entretien. Questions clés et signes révélateurs.",
+                "training2-title": "💬 Scripts adaptés",
+                "training2-desc": "Téléchargez nos scripts de vente pré-rédigés pour chaque profil DISC. Personnalisez-les selon votre style.",
+                "training3-title": "📊 Tableau de comparaison",
+                "training3-desc": "Visualisez les différences entre les profils et les arguments qui fonctionnent le mieux pour chacun.",
+                "training4-title": "🎥 Vidéos démonstration",
+                "training4-desc": "Regardez des simulations de ventes réelles avec chaque type de personnalité. Analysez les techniques gagnantes.",
+                "training-btn": "Voir la fiche technique",
+                
+                // Tools
+                "tools-title": "Boîte à outils du distributeur",
+                "tool1-title": "Présentations PowerPoint",
+                "tool1-desc": "Présentations clés en main adaptées à différents contextes (individuel, groupe, webinaire)",
+                "tool2-title": "Fiches produits détaillées",
+                "tool2-desc": "Arguments techniques, études scientifiques et FAQ pour répondre à toutes les objections",
+                "tool3-title": "Calculateur de revenus",
+                "tool3-desc": "Outil pour montrer le potentiel de revenus avec différents scénarios de développement",
+                "tool4-title": "Guide de recrutement",
+                "tool4-desc": "Méthodologie pour identifier, approcher et former de nouveaux distributeurs",
+                
+                // Footer
+                "footer-about": "Double X Nutrilite",
+                "footer-desc": "La nutrition complète depuis 1934. Formule triple action avec concentrés de plantes exclusifs.",
+                "footer-contact": "Contact",
+                "footer-email": "Email: info@nutrilite-example.com",
+                "footer-phone": "Téléphone: +509 XX XX XX XX",
+                "footer-hours": "Lun-Ven: 9h-18h",
+                "footer-links": "Liens rapides",
+                "footer-link1": "Espace Client",
+                "footer-link2": "Espace Distributeur",
+                "footer-link3": "Demande de consultation",
+                "footer-copyright": "© 2024 Nutrilite Double X. Tous droits réservés."
+            },
+            
+            en: {
+                "nav-client": "Client",
+                "nav-distributor": "Distributor",
+                "client-hero-title": "Double X Nutrilite: Complete Nutrition",
+                "client-hero-subtitle": "The most advanced triple action formula: vitamins, minerals, antioxidants and exclusive plant concentrates for optimal vitality.",
+                "client-cta1": "Discover benefits",
+                "client-cta2": "Get free advice",
+                "client-highlights-title": "Why Double X?",
+                "highlight1-title": "Plant Concentrates",
+                "highlight1-desc": "Exclusive extracts from plants grown without pesticides in our Nutrilite farms",
+                "highlight2-title": "Triple Scientific Formula",
+                "highlight2-desc": "3 distinct complexes for optimal absorption and effectiveness",
+                "highlight3-title": "Antioxidant Protection",
+                "highlight3-desc": "Unique combination to protect your cells from oxidative stress",
+                "disc-title": "Adapt your approach with DISC",
+                "d-title": "DOMINANT",
+                "d-subtitle": "The Builder • Results-Oriented",
+                "d-desc": "Direct, competitive, likes challenges and concrete results. Values efficiency and time saving.",
+                "d-cta": "See adapted pitch",
+                "i-title": "INFLUENTIAL",
+                "i-subtitle": "The Communicator • Sociable",
+                "i-desc": "Enthusiastic, persuasive, optimistic. Enjoys social relationships and being the center of attention.",
+                "i-cta": "See adapted pitch",
+                "s-title": "STEADY",
+                "s-subtitle": "The Collaborator • Reliable",
+                "s-desc": "Loyal, patient, cooperative. Seeks stability, security and harmonious relationships.",
+                "s-cta": "See adapted pitch",
+                "c-title": "CONSCIENTIOUS",
+                "c-subtitle": "The Analyst • Precise",
+                "c-desc": "Methodical, precise, analytical. Values quality, data and rigorous processes.",
+                "c-cta": "See adapted pitch",
+                "lead-form-title": "Get your free consultation",
+                "form-name": "Full name *",
+                "form-email": "Email *",
+                "form-phone": "Phone",
+                "form-interest": "Interest",
+                "form-option1": "Select an option",
+                "form-option2": "Double X Product",
+                "form-option3": "Business opportunity",
+                "form-option4": "Both",
+                "form-message": "Message or questions",
+                "form-submit": "Send request",
+                "dist-hero-title": "Distributor Training Space",
+                "dist-hero-subtitle": "Master the DISC approach to multiply your Double X sales. Tools, scripts and proven strategies.",
+                "dist-cta1": "Access trainings",
+                "dist-cta2": "Download tools",
+                "training-title": "Advanced DISC Training",
+                "training1-title": "🎯 Identify profiles",
+                "training1-desc": "Learn to recognize the 4 personality types in less than 5 minutes of interview. Key questions and revealing signs.",
+                "training2-title": "💬 Adapted scripts",
+                "training2-desc": "Download our pre-written sales scripts for each DISC profile. Customize them according to your style.",
+                "training3-title": "📊 Comparison chart",
+                "training3-desc": "Visualize the differences between profiles and the arguments that work best for each.",
+                "training4-title": "🎥 Demonstration videos",
+                "training4-desc": "Watch real sales simulations with each personality type. Analyze winning techniques.",
+                "training-btn": "See technical sheet",
+                "tools-title": "Distributor Toolbox",
+                "tool1-title": "PowerPoint Presentations",
+                "tool1-desc": "Ready-to-use presentations adapted to different contexts (individual, group, webinar)",
+                "tool2-title": "Detailed product sheets",
+                "tool2-desc": "Technical arguments, scientific studies and FAQ to answer all objections",
+                "tool3-title": "Income calculator",
+                "tool3-desc": "Tool to show income potential with different development scenarios",
+                "tool4-title": "Recruitment guide",
+                "tool4-desc": "Methodology to identify, approach and train new distributors",
+                "footer-about": "Double X Nutrilite",
+                "footer-desc": "Complete nutrition since 1934. Triple action formula with exclusive plant concentrates.",
+                "footer-contact": "Contact",
+                "footer-email": "Email: info@nutrilite-example.com",
+                "footer-phone": "Phone: +509 XX XX XX XX",
+                "footer-hours": "Mon-Fri: 9am-6pm",
+                "footer-links": "Quick links",
+                "footer-link1": "Client Space",
+                "footer-link2": "Distributor Space",
+                "footer-link3": "Consultation request",
+                "footer-copyright": "© 2024 Nutrilite Double X. All rights reserved."
+            },
+            
+            ht: {
+                "nav-client": "Kliyan",
+                "nav-distributor": "Distribitè",
+                "client-hero-title": "Double X Nutrilite: Nitrisyon Konplè",
+                "client-hero-subtitle": "Fòmil twa aksyon ki pi avanse a: vitamin, mineral, antiosidan ak konsantre plant eksklizif pou yon vitalite optimal.",
+                "client-cta1": "Dekouvri benefis yo",
+                "client-cta2": "Jwenn konsèy gratis",
+                "client-highlights-title": "Poukisa Double X?",
+                "highlight1-title": "Konsantre Plant",
+                "highlight1-desc": "Ekstra eksklizif ki soti nan plant ki grandi san pestisid nan fèm Nutrilite nou yo",
+                "highlight2-title": "Fòmil Syantifik Twa Pwen",
+                "highlight2-desc": "3 konplèks distenk pou absòpsyon ak efikasite optimal",
+                "highlight3-title": "Pwoteksyon Antiosidan",
+                "highlight3-desc": "Kombinezon inik pou pwoteje selil ou kont estrès oksidatif",
+                "disc-title": "Adapte apwòch ou ak DISC",
+                "d-title": "DOMINAN",
+                "d-subtitle": "Bòs Mason an • Oryante sou Rezilta",
+                "d-desc": "Dirèk, konpetitif, renmen defi ak rezilta konkrè. Valè efikasite ak ekonomi tan.",
+                "d-cta": "Wè prezantasyon adapte",
+                "i-title": "ENFLIYAN",
+                "i-subtitle": "Kominikatè a • Sosyab",
+                "i-desc": "Antouzyast, konvenkan, optimis. Renmen relasyon sosyal epi li renmen tounen sant atansyon.",
+                "i-cta": "Wè prezantasyon adapte",
+                "s-title": "STAB",
+                "s-subtitle": "Kolaboratè a • Serye",
+                "s-desc": "Loyal, pasyan, koperatif. Chèche estabilite, sekirite ak relasyon amonye.",
+                "s-cta": "Wè prezantasyon adapte",
+                "c-title": "KONSYANSYE",
+                "c-subtitle": "Analis la • Presi",
+                "c-desc": "Metodik, presi, analitik. Valè kalite, done ak pwosesis rijid.",
+                "c-cta": "Wè prezantasyon adapte",
+                "lead-form-title": "Jwenn konsiltasyon gratis ou",
+                "form-name": "Non konplè *",
+                "form-email": "Imèl *",
+                "form-phone": "Telefòn",
+                "form-interest": "Enterè",
+                "form-option1": "Chwazi yon opsyon",
+                "form-option2": "Pwodwi Double X",
+                "form-option3": "Opòtinite biznis",
+                "form-option4": "Toude",
+                "form-message": "Mesaj oswa kesyon",
+                "form-submit": "Voye demann",
+                "dist-hero-title": "Espas Fòmasyon Distribitè",
+                "dist-hero-subtitle": "Mètize apwòch DISC pou miltipliye lavant Double X ou yo. Zouti, script ak estrateji ki pwouve.",
+                "dist-cta1": "Aksede fòmasyon yo",
+                "dist-cta2": "Telechaje zouti yo",
+                "training-title": "Fòmasyon DISC Avanse",
+                "training1-title": "🎯 Idantifye pwofil yo",
+                "training1-desc": "Aprann rekonèt 4 kalite pèsonalite nan mwens pase 5 minit entèvyou. Kesyon kle ak siy revelatè.",
+                "training2-title": "💬 Script adapte",
+                "training2-desc": "Telechaje script lavant nou ki deja ekri pou chak pwofil DISC. Personnalize yo dapre style ou.",
+                "training3-title": "📊 Tablo konparezon",
+                "training3-desc": "Vizyalize diferans ki genyen ant pwofil yo ak agiman ki fonksyone pi byen pou chak.",
+                "training4-title": "🎥 Videyo demonstrasyon",
+                "training4-desc": "Gade simülasyon lavant reyèl ak chak kalite pèsonalite. Analize teknik gayan yo.",
+                "training-btn": "Wè fich teknik",
+                "tools-title": "Bwat Zouti Distribitè",
+                "tool1-title": "Prezantasyon PowerPoint",
+                "tool1-desc": "Prezantasyon pare pou itilize adapte a diferan kontèks (endividyèl, gwoup, webinar)",
+                "tool2-title": "Fich pwodwi detaye",
+                "tool2-desc": "Agiman teknik, etid syantifik ak FAQ pou reponn a tout objeksyon",
+                "tool3-title": "Kalkilatè revni",
+                "tool3-desc": "Zouti pou montre potansyel revni ak diferan senaryo devlopman",
+                "tool4-title": "Gid rekritman",
+                "tool4-desc": "Metodoloji pou idantifye, apwoche ak fòme nouvo distribitè",
+                "footer-about": "Double X Nutrilite",
+                "footer-desc": "Nitrisyon konplè depi 1934. Fòmil twa aksyon ak konsantre plant eksklizif.",
+                "footer-contact": "Kontak",
+                "footer-email": "Imèl: info@nutrilite-example.com",
+                "footer-phone": "Telefòn: +509 XX XX XX XX",
+                "footer-hours": "Lendi-Vandredi: 9è-18è",
+                "footer-links": "Lyen rapid",
+                "footer-link1": "Espas Kliyan",
+                "footer-link2": "Espas Distribitè",
+                "footer-link3": "Demann konsiltasyon",
+                "footer-copyright": "© 2024 Nutrilite Double X. Tout dwa rezève."
+            }
+        };
+
+        // Language Management
+        let currentLang = 'fr';
+        
+        document.querySelectorAll('.lang-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                // Update active button
+                document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+                
+                // Change language
+                currentLang = this.getAttribute('data-lang');
+                updateLanguage();
+            });
+        });
+
+        function updateLanguage() {
+            // Update all elements with data-lang-key attribute
+            document.querySelectorAll('[data-lang-key]').forEach(element => {
+                const key = element.getAttribute('data-lang-key');
+                if (translations[currentLang][key]) {
+                    if (element.tagName === 'INPUT' || element.tagName === 'TEXTAREA') {
+                        element.placeholder = translations[currentLang][key];
+                    } else if (element.tagName === 'OPTION') {
+                        element.textContent = translations[currentLang][key];
+                    } else {
+                        element.textContent = translations[currentLang][key];
+                    }
+                }
+            });
+        }
+
+        // User Type Management
+        document.querySelectorAll('.user-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                // Update active button
+                document.querySelectorAll('.user-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+                
+                // Show/hide sections
+                const userType = this.getAttribute('data-user');
+                if (userType === 'client') {
+                    document.getElementById('client-section').classList.remove('hidden');
+                    document.getElementById('distributor-section').classList.add('hidden');
+                } else {
+                    document.getElementById('client-section').classList.add('hidden');
+                    document.getElementById('distributor-section').classList.remove('hidden');
+                }
+            });
+        });
+
+        // Show DISC pitch
+        function showPitch(type) {
+            const pitches = {
+                d: {
+                    fr: "Double X n'est pas un complément, c'est un multiplicateur de performance. Pour ceux qui veulent des résultats concrets et optimiser leur énergie au quotidien.",
+                    en: "Double X is not a supplement, it's a performance multiplier. For those who want concrete results and optimize their daily energy.",
+                    ht: "Double X se pa yon konpleman, se yon miltiplikatè pèfòmans. Pou moun ki vle rezilta konkrè epi optimize enèji yo chak jou."
+                },
+                i: {
+                    fr: "Imaginez avoir toute l'énergie pour vos projets et rester rayonnant ! Double X, c'est LE produit phare Nutrilite qui va booster votre vitalité visiblement.",
+                    en: "Imagine having all the energy for your projects and staying radiant! Double X is THE flagship Nutrilite product that will visibly boost your vitality.",
+                    ht: "Imajine gen tout enèji pou pwojè ou epi rete radyan! Double X se PWODUI prensipal Nutrilite ki pral amelyore vitalite ou vizibman."
+                },
+                s: {
+                    fr: "Double X est un produit sérieux et fiable pour prendre soin de vous et de vos proches sur le long terme. Une routine de santé simple et efficace.",
+                    en: "Double X is a serious and reliable product to take care of yourself and your loved ones in the long term. A simple and effective health routine.",
+                    ht: "Double X se yon pwodui serye ak serye pou pran swen tèt ou ak moun ou renmen yo alontèm. Yon woutin sante senp ak efikas."
+                },
+                c: {
+                    fr: "Double X combine 1) vitamines/minéraux dosés, 2) antioxydants et 3) concentrés de plantes brevetés. Une formulation scientifique optimisée pour une biodisponibilité maximale.",
+                    en: "Double X combines 1) dosed vitamins/minerals, 2) antioxidants and 3) patented plant concentrates. A scientific formulation optimized for maximum bioavailability.",
+                    ht: "Double X konbine 1) vitamin/mineral doze, 2) antiosidan ak 3) konsantre plant patante. Yon fòmilasyon syantifik optimize pou byodisponibilite maksimòm."
+                }
+            };
+            
+            alert(pitches[type][currentLang]);
+        }
+
+        // Form submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = {
+                name: document.getElementById('name').value,
+                email: document.getElementById('email').value,
+                phone: document.getElementById('phone').value,
+                interest: document.getElementById('interest').value,
+                message: document.getElementById('message').value,
+                lang: currentLang,
+                userType: document.querySelector('.user-btn.active').getAttribute('data-user')
+            };
+            
+            // Simulate form submission
+            console.log('Form submitted:', formData);
+            
+            // Show success message
+            const messages = {
+                fr: "Merci ! Votre demande a été envoyée. Un conseiller Nutrilite vous contactera dans les 24h.",
+                en: "Thank you! Your request has been sent. A Nutrilite advisor will contact you within 24 hours.",
+                ht: "Mèsi! Demann ou te voye. Yon konseye Nutrilite pral kontakte ou nan 24 èdtan."
+            };
+            
+            alert(messages[currentLang]);
+            
+            // Reset form
+            this.reset();
+        });
+
+        // Scroll to section
+        function scrollToSection(sectionId) {
+            const element = document.getElementById(sectionId);
+            if (element) {
+                element.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        // Initialize
+        updateLanguage();
+    </script>
+</body>
+</html>
